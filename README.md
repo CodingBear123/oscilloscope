@@ -4,6 +4,8 @@ A real-time oscilloscope plugin (VST3 / AU / Standalone) written in C++ with [JU
 It passes audio through untouched and draws a steady, readable picture of the waveform, so you can see the shape
 of a drum hit or how a sound sits in time.
 
+![The oscilloscope in Sync mode, showing one bar of a kick and snare beat on the beat grid](docs/screenshot.png)
+
 ## Features
 
 - **Transient-triggered capture**: waits for a hit, records it, and stops when the sound goes quiet, so every hit
