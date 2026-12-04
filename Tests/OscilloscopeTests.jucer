@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="088f12" name="OscilloscopeTests" projectType="consoleapp" useAppConfig="0" addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" version="0.1.0" companyName="Mangroove" bundleIdentifier="com.mangroove.oscilloscope.tests" defines='JucePlugin_Name="Mangroove\ Oscilloscope" JucePlugin_IsSynth=0 JucePlugin_WantsMidiInput=0 JucePlugin_ProducesMidiOutput=0 JucePlugin_IsMidiEffect=0' cppLanguageStandard="20" displaySplashScreen="0">
+  <MAINGROUP id="fcdf21" name="OscilloscopeTests">
+    <GROUP id="{a2a9ba}" name="Source">
+<FILE id="255fe5" name="PluginEditor.cpp" compile="1" resource="0" file="../Source/PluginEditor.cpp"/>
+<FILE id="0588d7" name="PluginEditor.h" compile="0" resource="0" file="../Source/PluginEditor.h"/>
+<FILE id="73b430" name="PluginProcessor.cpp" compile="1" resource="0" file="../Source/PluginProcessor.cpp"/>
+<FILE id="8d01a3" name="PluginProcessor.h" compile="0" resource="0" file="../Source/PluginProcessor.h"/>
+<GROUP id="{d39ef8}" name="tests">
+<FILE id="4def42" name="TestMain.cpp" compile="1" resource="0" file="../Source/tests/TestMain.cpp"/>
+</GROUP>
+<GROUP id="{a01ff8}" name="ui">
+<GROUP id="{01e868}" name="assets">
+<FILE id="187870" name="Inter-Bold.ttf" compile="0" resource="1" file="../Source/ui/assets/Inter-Bold.ttf"/>
+<FILE id="23163b" name="Inter-SemiBold.ttf" compile="0" resource="1" file="../Source/ui/assets/Inter-SemiBold.ttf"/>
+<FILE id="575d62" name="JetBrainsMono-Regular.ttf" compile="0" resource="1" file="../Source/ui/assets/JetBrainsMono-Regular.ttf"/>
+<GROUP id="{100cd4}" name="licenses">
+<FILE id="40f1b3" name="Inter-OFL.txt" compile="0" resource="1" file="../Source/ui/assets/licenses/Inter-OFL.txt"/>
+<FILE id="031cca" name="JetBrainsMono-OFL.txt" compile="0" resource="1" file="../Source/ui/assets/licenses/JetBrainsMono-OFL.txt"/>
+</GROUP>
+</GROUP>
+</GROUP>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0" JUCE_WEB_BROWSER="0"
+               JUCE_USE_CURL="0"/>
+  <EXPORTFORMATS>
+    <XCODE_MAC targetFolder="Builds/MacOSX">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="OscilloscopeTests"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="OscilloscopeTests"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../JUCE/modules"/>
+      </MODULEPATHS>
+    </XCODE_MAC>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
