@@ -13,7 +13,7 @@ namespace
 }
 
 //==============================================================================
-// The look every Mangroove plugin shares (../../Shared/MangrooveStyle.h, ../../Design/Design System.md):
+// The look every Mangroove plugin shares (../../Design/Code/MangrooveStyle.h, ../../Design/Design System.md):
 // a clay body and panels, a dark screen for the trace, stone keys that show their state with an LED strip,
 // printed legends, mono values and leaf green for the trace and lit states.
 namespace Palette

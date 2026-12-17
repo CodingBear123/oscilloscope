@@ -3,7 +3,7 @@
 #pragma once
 
 #include <JuceHeader.h>
-#include "../../Shared/MangrooveStyle.h"   // the look every Mangroove plugin shares
+#include "../../Design/Code/MangrooveStyle.h"   // the look every Mangroove plugin shares
 #include "PluginProcessor.h"
 #include <vector>
 
